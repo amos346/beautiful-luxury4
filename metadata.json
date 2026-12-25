@@ -1,0 +1,6 @@
+{
+  "name": "Beautiful Luxury",
+  "description": "Exquisite handcrafted designer luxury bags based in Lagos State, Nigeria.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
